@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Technical appendix - Vaccine mandate decision aid</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="standalone-appendix">
+    <main class="app-shell narrow">
+      <header class="app-header">
+        <div class="brand">
+          <div class="brand-mark">VM</div>
+          <div class="brand-text">
+            <div class="brand-title">Vaccine Mandate Decision Aid</div>
+            <div class="brand-subtitle">Technical appendix: cost and benefit parameters</div>
+          </div>
+        </div>
+      </header>
+
+      <article class="card">
+        <div class="card-header">
+          <h1>Purpose</h1>
+        </div>
+        <div class="card-body">
+          <p>
+            This short technical note documents how the default cost and benefit parameters in the decision aid are structured and where they are anchored in the empirical and policy literature.
+            Values are designed as transparent starting points for analysis. Users are expected to update them with country specific data before using the tool for formal regulatory impact assessment.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Cost parameters</h2>
+        </div>
+        <div class="card-body">
+          <p>
+            The costing framework follows the template in the accompanying working document and groups costs into government programme implementation, enforcement and compliance, health system impacts,
+            labour market impacts, and individual or household time and out of pocket costs. All costs are handled in the tool as incremental values relative to a baseline without the mandate.
+          </p>
+
+          <h3>Programme and IT costs</h3>
+          <p>
+            For France and Italy, indicative IT and programme administration costs are anchored on published information about the development and operation of digital Covid certificates and health pass systems.
+            For example, European Union level documents report around EUR 135 million of funding for the EU Digital Covid Certificate infrastructure, with member states bearing additional national implementation
+            and maintenance costs. Public sources and media reports for France suggest one off development costs in the order of EUR 6 to 7 million and monthly hosting and maintenance in the tens of thousands of euros.
+            For Australia, national level vaccine information systems and check in apps already existed, so incremental IT costs for a new mandate are assumed to be smaller and largely related to configuration and verification rules.
+          </p>
+
+          <h3>Testing and certification costs</h3>
+          <p>
+            Testing costs are a key driver of private and public expenditure for mandates that allow regular testing as an alternative to vaccination. France and Italy both introduced price caps on rapid antigen tests
+            during the main health pass period. In Italy, worker tests were capped at around EUR 15 per test for adults, while France introduced price caps that varied by pharmacy and test type, with many tests priced in the
+            EUR 20 to 25 range for adults paying out of pocket. Social security in France also covered very large volumes of tests earlier in the pandemic, with aggregate spending reported in the tens of billions of euros.
+            In Australia, Medicare schedules and Commonwealth documents indicate remuneration per Covid 19 vaccine dose in the order of AUD 20 to 60 per dose, which provides an anchor for the value of staff time and infrastructure
+            used for either vaccination or supervised testing.
+          </p>
+
+          <h3>Health system and labour market costs</h3>
+          <p>
+            The health system component includes costs of managing adverse events following immunisation, incremental clinic visits linked to mandates, and any additional care related to enforcement, for example mental health consultations.
+            National adverse event compensation schemes, such as the Australian Covid 19 Vaccine Claims Scheme, provide an upper bound on potential liability, but events are rare in practice. Labour market costs capture staff absences,
+            replacement costs and recruitment when mandates lead to resignations in key sectors such as health and aged care. In Australia, for example, survey evidence suggests a non trivial share of staff departures following mandate
+            announcements in aged care and hospital settings, which can be translated into recruitment and training costs using standard unit cost estimates.
+          </p>
+
+          <h3>Individual time and out of pocket costs</h3>
+          <p>
+            Individual costs include time spent arranging vaccination or tests, travel time, and any user charges for tests or medical certificates required for exemptions. Italian and French regulations capped test prices for unvaccinated
+            workers who needed repeated testing, which provides a realistic order of magnitude for direct out of pocket expenses in those settings. For Australia, similar orders of magnitude can be derived from private market prices for travel tests
+            and from published fee schedules where private testing was offered.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Benefit parameters</h2>
+        </div>
+        <div class="card-body">
+          <p>
+            The main health benefit in the decision aid is the number of Covid 19 deaths averted per 100,000 population that can be attributed to the mandate or pass. The tool allows this to be entered directly,
+            or derived indirectly from evidence on vaccine uptake effects combined with estimates of deaths averted per percentage point increase in coverage.
+          </p>
+
+          <h3>Linking uptake to deaths averted</h3>
+          <p>
+            The default calibration for uptake effects uses published evaluations of Covid certificate or health pass policies in Europe. One influential study by Oliu Barton and colleagues in Nature Communications
+            estimated that announcement of Covid certificate policies in France increased first dose uptake by around 13 percentage points and averted roughly 4,000 deaths over the second half of 2021, while in Italy the
+            corresponding figures were about 10 percentage points and 1,300 deaths. When normalised by population, this implies that each additional percentage point of vaccine coverage attributable to the pass prevented roughly
+            0.4 to 0.5 deaths per 100,000 population in France and around 0.2 to 0.3 deaths per 100,000 in Italy over that period.
+          </p>
+
+          <p>
+            In the decision aid, these ranges are used as optional defaults for the parameter "deaths averted per percentage point increase in coverage" in France and Italy. For Australia, no single published estimate is used,
+            and users are expected to draw on local modelling work by national institutes or academic groups to populate this field. The tool then multiplies the assumed mandate induced increase in vaccine uptake by the deaths averted
+            per percentage point to generate a suggested "lives saved per 100,000" figure, which users can apply or override explicitly.
+          </p>
+
+          <h3>Valuing health gains</h3>
+          <p>
+            Monetised benefits are derived by applying a value of a statistical life to the estimated lives saved. Default values are set in line with national guidance documents and the OECD review of value of statistical life estimates,
+            converted to the selected price year in each country. For example, for high income countries the OECD central VSL estimate is around USD 5 to 7 million in 2015 prices, which translates into several million euros or Australian dollars
+            once adjusted for income levels and inflation. Users can override these defaults with the official national values used in regulatory impact analysis in their jurisdiction.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Using and updating the parameters</h2>
+        </div>
+        <div class="card-body">
+          <p>
+            The decision aid is designed to be transparent. Every cost or benefit input displayed on the Costs and Benefits tabs has an associated source field and notes column in the underlying configuration.
+            Country teams should maintain a simple evidence register that records, for each parameter, whether it comes from an official publication, a peer reviewed paper, or a proxy assumption, and when it was last updated.
+          </p>
+          <p>
+            Before using the tool for high stakes policy decisions, users should check that baseline epidemiology, vaccine effectiveness, testing strategies, and the cost structure match the current context in their country.
+            Where uncertainty is large, analysts can run low, central and high scenarios and compare the resulting benefit cost ratios and predicted support for alternative mandate designs.
+          </p>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
